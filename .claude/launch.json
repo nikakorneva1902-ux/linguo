@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "focus2-next",
+      "runtimeExecutable": "/private/tmp/claude-501/-Users-nika-Desktop-project/e36b1a13-c039-49ad-92a1-2a344cde89a4/scratchpad/nodejs/node-v22.12.0-darwin-arm64/bin/node",
+      "runtimeArgs": ["/Users/nika/Desktop/focus2-next/node_modules/next/dist/bin/next", "dev", "-p", "4000"],
+      "port": 4000
+    }
+  ]
+}
